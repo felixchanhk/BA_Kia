@@ -1,0 +1,10 @@
+{
+    "required-field": "Required Field",
+    "reminder": "Reminder",
+    "close": "Close",
+    "matrix-item": "Item",
+    "matrix-delete-item-message": "Confirm to delete?",
+    "delete-confirm": "Delete",
+    "delete-close": "Close",
+    "confirm": "Confirm"
+}

@@ -1,0 +1,612 @@
+@font-face {
+  font-family: 'angular-icon';
+  src:  url('fonts/angular-icon.eot?v3jun8');
+  src:  url('fonts/angular-icon.eot?v3jun8#iefix') format('embedded-opentype'),
+    url('fonts/angular-icon.ttf?v3jun8') format('truetype'),
+    url('fonts/angular-icon.woff?v3jun8') format('woff'),
+    url('fonts/angular-icon.svg?v3jun8#angular-icon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="angular-icon-"], [class*=" angular-icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'angular-icon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.angular-icon-filter:before {
+  content: "\e9c1";
+}
+.angular-icon-close-3:before {
+  content: "\e9bf";
+}
+.angular-icon-tick3:before {
+  content: "\e9c0";
+}
+.angular-icon-arrow-drop-down:before {
+  content: "\e9bd";
+}
+.angular-icon-arrow-drop-up:before {
+  content: "\e9be";
+}
+.angular-icon-review:before {
+  content: "\e9bc";
+}
+.angular-icon-url:before {
+  content: "\e9bb";
+}
+.angular-icon-EyeInvisible:before {
+  content: "\e9ba";
+}
+.angular-icon-Eye:before {
+  content: "\e9b9";
+}
+.angular-icon-attachment:before {
+  content: "\e9b8";
+}
+.angular-icon-mfa:before {
+  content: "\e9b7";
+}
+.angular-icon-sms:before {
+  content: "\e9b6";
+}
+.angular-icon-scan:before {
+  content: "\e9b5";
+}
+.angular-icon-shortcut:before {
+  content: "\e9b4";
+}
+.angular-icon-exclamation-mark:before {
+  content: "\e9b1";
+}
+.angular-icon-auction1:before {
+  content: "\e9b2";
+}
+.angular-icon-category1:before {
+  content: "\e9b3";
+}
+.angular-icon-live-streaming:before {
+  content: "\e9b0";
+}
+.angular-icon-dashboard:before {
+  content: "\e9af";
+}
+.angular-icon-scientist:before {
+  content: "\e9ae";
+}
+.angular-icon-auction:before {
+  content: "\e9ad";
+}
+.angular-icon-unlock:before {
+  content: "\e9ab";
+}
+.angular-icon-lock:before {
+  content: "\e9ac";
+}
+.angular-icon-add1:before {
+  content: "\e9aa";
+}
+.angular-icon-like:before {
+  content: "\e9a9";
+}
+.angular-icon-score:before {
+  content: "\e9a8";
+}
+.angular-icon-star:before {
+  content: "\e9a6";
+}
+.angular-icon-stars:before {
+  content: "\e9a7";
+}
+.angular-icon-organization1:before {
+  content: "\e9a4";
+}
+.angular-icon-interst:before {
+  content: "\e9a5";
+}
+.angular-icon-pending:before {
+  content: "\e9a3";
+}
+.angular-icon-Cross:before {
+  content: "\e9a1";
+}
+.angular-icon-tick1:before {
+  content: "\e9a2";
+}
+.angular-icon-file-manager:before {
+  content: "\e9a0";
+}
+.angular-icon-inbox-document-text:before {
+  content: "\e99f";
+}
+.angular-icon-location:before {
+  content: "\e99e";
+}
+.angular-icon-book:before {
+  content: "\e99d";
+}
+.angular-icon-auto_translate:before {
+  content: "\e99b";
+}
+.angular-icon-milestone:before {
+  content: "\e99c";
+}
+.angular-icon-seo:before {
+  content: "\e99a";
+}
+.angular-icon-disable:before {
+  content: "\e998";
+}
+.angular-icon-enable:before {
+  content: "\e999";
+}
+.angular-icon-shipping:before {
+  content: "\e997";
+}
+.angular-icon-404:before {
+  content: "\e994";
+}
+.angular-icon-content_copy:before {
+  content: "\e995";
+}
+.angular-icon-repeat:before {
+  content: "\e996";
+}
+.angular-icon-menu_2:before {
+  content: "\e993";
+}
+.angular-icon-more1:before {
+  content: "\e992";
+}
+.angular-icon-customer:before {
+  content: "\e991";
+}
+.angular-icon-order:before {
+  content: "\e990";
+}
+.angular-icon-currency:before {
+  content: "\e98f";
+}
+.angular-icon-inventory:before {
+  content: "\e98e";
+}
+.angular-icon-qty:before {
+  content: "\e98d";
+}
+.angular-icon-hashtag:before {
+  content: "\e98c";
+}
+.angular-icon-mail_outline:before {
+  content: "\e98b";
+}
+.angular-icon-achievements:before {
+  content: "\e929";
+}
+.angular-icon-add:before {
+  content: "\e92a";
+}
+.angular-icon-alumni:before {
+  content: "\e92b";
+}
+.angular-icon-Analytics:before {
+  content: "\e92c";
+}
+.angular-icon-arrow1:before {
+  content: "\e92d";
+}
+.angular-icon-arrow2:before {
+  content: "\e92e";
+}
+.angular-icon-artist:before {
+  content: "\e92f";
+}
+.angular-icon-back:before {
+  content: "\e930";
+}
+.angular-icon-board:before {
+  content: "\e931";
+}
+.angular-icon-camera:before {
+  content: "\e932";
+}
+.angular-icon-campaign:before {
+  content: "\e933";
+}
+.angular-icon-category:before {
+  content: "\e934";
+}
+.angular-icon-charity:before {
+  content: "\e935";
+}
+.angular-icon-client:before {
+  content: "\e936";
+}
+.angular-icon-concentration:before {
+  content: "\e937";
+}
+.angular-icon-console:before {
+  content: "\e938";
+}
+.angular-icon-content:before {
+  content: "\e939";
+}
+.angular-icon-cross:before {
+  content: "\e93a";
+}
+.angular-icon-cross2:before {
+  content: "\e93b";
+}
+.angular-icon-date:before {
+  content: "\e93c";
+}
+.angular-icon-delete:before {
+  content: "\e93d";
+}
+.angular-icon-details:before {
+  content: "\e93e";
+}
+.angular-icon-download1:before {
+  content: "\e93f";
+}
+.angular-icon-upload:before {
+  content: "\e9c2";
+}
+.angular-icon-dropdown:before {
+  content: "\e940";
+}
+.angular-icon-dropdown1:before {
+  content: "\e941";
+}
+.angular-icon-dropdown2:before {
+  content: "\e942";
+}
+.angular-icon-dropdown3:before {
+  content: "\e943";
+}
+.angular-icon-dropdown22:before {
+  content: "\e944";
+}
+.angular-icon-edit:before {
+  content: "\e945";
+}
+.angular-icon-exhibition:before {
+  content: "\e946";
+}
+.angular-icon-fail:before {
+  content: "\e947";
+}
+.angular-icon-faq:before {
+  content: "\e948";
+}
+.angular-icon-food:before {
+  content: "\e949";
+}
+.angular-icon-gallery:before {
+  content: "\e94a";
+}
+.angular-icon-game:before {
+  content: "\e94b";
+}
+.angular-icon-gift:before {
+  content: "\e94c";
+}
+.angular-icon-ibeacon:before {
+  content: "\e94d";
+}
+.angular-icon-iBeacons:before {
+  content: "\e94e";
+}
+.angular-icon-img:before {
+  content: "\e94f";
+}
+.angular-icon-intranet:before {
+  content: "\e950";
+}
+.angular-icon-judges:before {
+  content: "\e951";
+}
+.angular-icon-language1:before {
+  content: "\e952";
+}
+.angular-icon-loyalty_level:before {
+  content: "\e953";
+}
+.angular-icon-mber_lv4:before {
+  content: "\e954";
+}
+.angular-icon-membership:before {
+  content: "\e955";
+}
+.angular-icon-menu_logout:before {
+  content: "\e956";
+}
+.angular-icon-menu:before {
+  content: "\e957";
+}
+.angular-icon-message:before {
+  content: "\e958";
+}
+.angular-icon-metadata:before {
+  content: "\e959";
+}
+.angular-icon-module:before {
+  content: "\e95a";
+}
+.angular-icon-more:before {
+  content: "\e95b";
+}
+.angular-icon-music:before {
+  content: "\e95c";
+}
+.angular-icon-neighbourhood:before {
+  content: "\e95d";
+}
+.angular-icon-news:before {
+  content: "\e95e";
+}
+.angular-icon-Notification:before {
+  content: "\e95f";
+}
+.angular-icon-organization:before {
+  content: "\e960";
+}
+.angular-icon-page_content:before {
+  content: "\e961";
+}
+.angular-icon-pdf:before {
+  content: "\e962";
+}
+.angular-icon-permission:before {
+  content: "\e963";
+}
+.angular-icon-press_release:before {
+  content: "\e964";
+}
+.angular-icon-preview:before {
+  content: "\e965";
+}
+.angular-icon-product:before {
+  content: "\e966";
+}
+.angular-icon-profile:before {
+  content: "\e967";
+}
+.angular-icon-project:before {
+  content: "\e968";
+}
+.angular-icon-promotion:before {
+  content: "\e969";
+}
+.angular-icon-qrcode:before {
+  content: "\e96a";
+}
+.angular-icon-redemption_record:before {
+  content: "\e96b";
+}
+.angular-icon-reduce:before {
+  content: "\e96c";
+}
+.angular-icon-reply:before {
+  content: "\e96d";
+}
+.angular-icon-reservation:before {
+  content: "\e96e";
+}
+.angular-icon-settings:before {
+  content: "\e96f";
+}
+.angular-icon-shop_library:before {
+  content: "\e970";
+}
+.angular-icon-sorting1:before {
+  content: "\e971";
+}
+.angular-icon-sorting2:before {
+  content: "\e972";
+}
+.angular-icon-sorting3:before {
+  content: "\e973";
+}
+.angular-icon-student:before {
+  content: "\e974";
+}
+.angular-icon-studio:before {
+  content: "\e975";
+}
+.angular-icon-Subscriptions:before {
+  content: "\e976";
+}
+.angular-icon-succeed:before {
+  content: "\e977";
+}
+.angular-icon-teacher:before {
+  content: "\e978";
+}
+.angular-icon-tick:before {
+  content: "\e979";
+}
+.angular-icon-tick2:before {
+  content: "\e97a";
+}
+.angular-icon-timeline_2:before {
+  content: "\e97b";
+}
+.angular-icon-timeline:before {
+  content: "\e97c";
+}
+.angular-icon-top_help:before {
+  content: "\e97d";
+}
+.angular-icon-top_history:before {
+  content: "\e97e";
+}
+.angular-icon-top_notification:before {
+  content: "\e97f";
+}
+.angular-icon-top_receipt:before {
+  content: "\e980";
+}
+.angular-icon-top_search:before {
+  content: "\e981";
+}
+.angular-icon-transaction_record:before {
+  content: "\e982";
+}
+.angular-icon-transaction_rules:before {
+  content: "\e983";
+}
+.angular-icon-translate:before {
+  content: "\e984";
+}
+.angular-icon-unit:before {
+  content: "\e985";
+}
+.angular-icon-user:before {
+  content: "\e986";
+}
+.angular-icon-venue:before {
+  content: "\e987";
+}
+.angular-icon-video_gallery:before {
+  content: "\e988";
+}
+.angular-icon-virtual-tour:before {
+  content: "\e989";
+}
+.angular-icon-winner:before {
+  content: "\e98a";
+}
+.angular-icon-language:before {
+  content: "\e928";
+}
+.angular-icon-html:before {
+  content: "\e926";
+}
+.angular-icon-text:before {
+  content: "\e927";
+}
+.angular-icon-eye_close:before {
+  content: "\e923";
+}
+.angular-icon-eye:before {
+  content: "\e924";
+}
+.angular-icon-calendar:before {
+  content: "\e925";
+}
+.angular-icon-people:before {
+  content: "\e922";
+}
+.angular-icon-mobile:before {
+  content: "\e921";
+}
+.angular-icon-call:before {
+  content: "\e920";
+}
+.angular-icon-download:before {
+  content: "\e91f";
+}
+.angular-icon-plus-2:before {
+  content: "\e91e";
+}
+.angular-icon-close-2:before {
+  content: "\e91d";
+}
+.angular-icon-no-record:before {
+  content: "\e919";
+}
+.angular-icon-drag:before {
+  content: "\e918";
+}
+.angular-icon-arrow_top:before {
+  content: "\e917";
+}
+.angular-icon-arrow-right1:before {
+  content: "\e916";
+}
+.angular-icon-minus:before {
+  content: "\e914";
+}
+.angular-icon-plus:before {
+  content: "\e915";
+}
+.angular-icon-play:before {
+  content: "\e913";
+}
+.angular-icon-close:before {
+  content: "\e900";
+}
+.angular-icon-arrow_left:before {
+  content: "\e901";
+}
+.angular-icon-arrow_down:before {
+  content: "\e902";
+}
+.angular-icon-arrow-left:before {
+  content: "\e903";
+}
+.angular-icon-arrow-top:before {
+  content: "\e91b";
+}
+.angular-icon-arrow-down:before {
+  content: "\e91c";
+}
+.angular-icon-arrow-right:before {
+  content: "\e904";
+}
+.angular-icon-arrow:before {
+  content: "\e905";
+}
+.angular-icon-search:before {
+  content: "\e906";
+}
+.angular-icon-list-view:before {
+  content: "\e907";
+}
+.angular-icon-grid-view:before {
+  content: "\e908";
+}
+.angular-icon-mark:before {
+  content: "\e909";
+}
+.angular-icon-mail:before {
+  content: "\e912";
+}
+.angular-icon-youtube:before {
+  content: "\e90a";
+}
+.angular-icon-youtube-2:before {
+  content: "\e90b";
+}
+.angular-icon-ig:before {
+  content: "\e90c";
+}
+.angular-icon-whatsapp:before {
+  content: "\e90d";
+}
+.angular-icon-fb:before {
+  content: "\e90e";
+}
+.angular-icon-twitter:before {
+  content: "\e90f";
+}
+.angular-icon-telegram:before {
+  content: "\e910";
+}
+.angular-icon-weibo:before {
+  content: "\e911";
+}
+.angular-icon-wechat:before {
+  content: "\e91a";
+}

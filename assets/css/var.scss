@@ -1,0 +1,82 @@
+@import "../../app/cccangular/css/autoload.scss";
+$basePath: '';
+$fontFaceNotoSansImportGoogle: 'yes';
+$colorTheme1: #AB7A3E;
+$bg: #F5EEDD;
+
+@mixin container-left-padding($desktop: true, $mobile: true) {
+	width: 100%;
+	margin-right: auto;
+	margin-left: auto;
+
+	@if $desktop == true {
+		padding-left: 100px;
+
+		@include respond(2500) {
+			padding-left: 100px;
+		}
+		@include respond(2000) {
+			padding-left: 100px;
+		}
+		@include respond(1500) {
+			padding-left: 100px;
+		}
+		@include respond(1200) {
+			padding-left: 3vw;
+		}
+	}
+	@if $mobile == true {
+		@include respond(sm) {
+			padding-left: 20px;
+		}
+		@include respond(xs) {
+			padding-left: 15px;
+		}
+	} @else {
+		@include respond(sm) {
+			padding-left: 0;
+		}
+		@include respond(xs) {
+			padding-left: 0;
+		}
+	}
+}
+
+@mixin container-right-padding($desktop: true, $mobile: true) {
+	width: 100%;
+	margin-right: auto;
+	margin-left: auto;
+
+	@if $desktop == true {
+		padding-right: 100px;
+
+		@include respond(2500) {
+			padding-right: 100px;
+		}
+		@include respond(2000) {
+			padding-right: 100px;
+		}
+		@include respond(1500) {
+			padding-right: 100px;
+		}
+		@include respond(1200) {
+			padding-right: 3vw;
+		}
+	}
+
+	@if $mobile == true {
+		@include respond(sm) {
+			padding-right: 20px;
+		}
+		@include respond(xs) {
+			padding-right: 15px;
+		}
+	} @else {
+		@include respond(sm) {
+			padding-right: 0;
+		}
+		@include respond(xs) {
+			padding-right: 0;
+		}
+	}
+}
